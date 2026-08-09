@@ -95,4 +95,4 @@ Este projeto está licenciado sob a licença **MIT**. Consulte o arquivo [LICENS
 
 ---
 
-*Última atualização: Setembro de 2025*
+*Última atualização: Agosto de 2026*
